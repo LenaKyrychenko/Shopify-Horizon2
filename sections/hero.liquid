@@ -99,7 +99,6 @@
     endif
   endif
 
-  # TODO: check
   if media_1 == 'image' and media_2 == 'image' and media_3 == 'image' 
     assign media_width_desktop = '50vw'
   else
@@ -112,7 +111,6 @@
     assign fallback_to_desktop = true
   endif
 
-    # TODO: check
   if fallback_to_desktop
     assign media_width_mobile = media_width_desktop
   elsif section.settings.stack_media_on_mobile or media_1_mobile != 'image' or media_2_mobile != 'image' or media_3_mobile != 'image'
