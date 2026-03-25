@@ -377,6 +377,50 @@
       },
       {
         "type": "header",
+        "content": "t:content.custom_fonts"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_custom_fonts",
+        "label": "t:options.enable_custom_fonts",
+        "default": false
+      },
+      {
+        "type": "select",
+        "id": "type_heading_custom_font",
+        "label": "t:options.type_heading_custom_font",
+        "options": [
+          {
+            "value": "beatrice",
+            "label": "t:options.font_beatrice"
+          },
+          {
+            "value": "cambon",
+            "label": "t:options.font_cambon"
+          }
+        ],
+        "default": "beatrice",
+        "visible_if": "{{ settings.enable_custom_fonts == true }}"
+      },
+      {
+        "type": "select",
+        "id": "type_body_custom_font",
+        "label": "t:options.type_body_custom_font",
+        "options": [
+          {
+            "value": "beatrice",
+            "label": "t:options.font_beatrice"
+          },
+          {
+            "value": "cambon",
+            "label": "t:options.font_cambon"
+          }
+        ],
+        "default": "cambon",
+        "visible_if": "{{ settings.enable_custom_fonts == true }}"
+      },
+      {
+        "type": "header",
         "content": "t:content.text_presets"
       },
       {
